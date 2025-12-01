@@ -1,1 +1,3 @@
 # MultimodalR
+
+This repository aims to give a beginner's guide to **Multimodal Reasoning**, a heated field of research at the cross-road of *Reasoning Models*, *Multimodal Models*, *Unified Understanding and Genration*, *Reinforcement Learning* and *World Models*. The guide first illustrates the basic architectures and algorithms of foundation models, including Large Language Models, Multimodal Large Lanugage Models, Diffusion Models and Unified MLLMS. Subsequently, we review the popular RL algorithms in the LLM context, including PPO, DPO and GRPO. Finally, we introduce current works on reasoning models.
